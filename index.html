@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Simple Webpage Example</title>
+
+    <!-- Inline CSS -->
+    <style>
+        body {
+            background-color: #f0f8ff;
+            font-family: Arial, sans-serif;
+        }
+
+        /* One paragraph with a different font */
+        .special-font {
+            font-family: "Courier New", monospace;
+        }
+
+        /* Hover and focus effects for links */
+        a:hover {
+            color: red;
+        }
+        a:focus {
+            outline: 2px solid blue;
+        }
+
+        /* Table styling */
+        table, th, td {
+            border: 1px solid black;
+        }
+        th {
+            background-color: #d0e0ff;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Skip Navigation Link -->
+    <a href="#maincontent">Skip to main content</a>
+
+    <h1 id="maincontent">My Simple Webpage</h1>
+
+    <!-- Paragraphs -->
+    <p>Welcome to my basic HTML webpage. This page includes <strong>many required elements</strong> and demonstrates <em>simple coding skills</em>.</p>
+
+    <p class="special-font">This paragraph uses a different font family to meet the inline CSS requirement. I also included a superscript like 10<sup>2</sup> and a subscript like H<sub>2</sub>O.</p>
+
+    <p>Here is a link to an external website: 
+        <a href="https://www.wikipedia.org" target="_blank">Visit Wikipedia</a>.
+    </p>
+
+    <!-- Level 2 Headings -->
+    <h2>My Favorite Activities</h2>
+
+    <!-- Unordered List -->
+    <ul>
+        <li>Reading</li>
+        <li>Hiking</li>
+        <li>Cooking</li>
+    </ul>
+
+    <h2>Steps in My Daily Routine</h2>
+
+    <!-- Ordered List -->
+    <ol>
+        <li>Wake up and stretch</li>
+        <li>Make coffee</li>
+        <li>Start work or school tasks</li>
+    </ol>
+
+    <!-- Simple Image -->
+    <img src="https://via.placeholder.com/150" alt="Placeholder image">
+
+    <!-- Complex Image with ARIA long description -->
+    <figure>
+        <img src="https://via.placeholder.com/300x150" alt="Landscape placeholder" aria-describedby="longdesc1">
+        <figcaption id="longdesc1">
+            This is a placeholder landscape image used to demonstrate ARIA long description for accessibility.
+        </figcaption>
+    </figure>
+
+    <!-- Data Table -->
+    <h2>Weekly Schedule</h2>
+    <table>
+        <tr>
+            <th scope="col">Day</th>
+            <th scope="col">Activity</th>
+            <th scope="col">Time</th>
+        </tr>
+        <tr>
+            <td scope="row">Monday</td>
+            <td>Work</td>
+            <td>9 AM - 5 PM</td>
+        </tr>
+        <tr>
+            <td scope="row">Tuesday</td>
+            <td>Class</td>
+            <td>6 PM - 8 PM</td>
+        </tr>
+        <tr>
+            <td scope="row">Wednesday</td>
+            <td>Gym</td>
+            <td>7 PM</td>
+        </tr>
+    </table>
+
+    <!-- Form Elements -->
+    <h2>Contact Form</h2>
+
+    <form>
+        <!-- Text Field -->
+        <label for="name">Your Name:</label>
+        <input type="text" id="name"><br><br>
+
+        <!-- Checkbox -->
+        <label>
+            <input type="checkbox" id="subscribe"> Subscribe to newsletter
+        </label><br><br>
+
+        <!-- Radio Button -->
+        <label>
+            <input type="radio" name="contact" value="email"> Contact me by email
+        </label>
+        <label>
+            <input type="radio" name="contact" value="phone"> Contact me by phone
+        </label><br><br>
+
+        <!-- Button -->
+        <button type="submit">Submit</button>
+    </form>
+
+</body>
+</html>
